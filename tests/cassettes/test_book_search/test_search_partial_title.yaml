@@ -1,0 +1,99 @@
+interactions:
+- request:
+    body: '{"query": "\nquery SearchBooks($search: String!) {\n    searchBookV2(query:
+      $search) {\n        id\n        title\n        slug\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"search": "Sap"}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '221'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: "{\"data\":{\"searchBookV2\":[{\"id\":\"clar7defg3473910hs5nfo3qcdj\",\"title\":\"SAP\",\"slug\":\"sudipta-malakar-sap-gn9g8\",\"authors\":[{\"name\":\"Sudipta
+        Malakar\"}]},{\"id\":\"clbzv05lb353110hvgiq0ck9n6\",\"title\":\"SAP\",\"slug\":\"malakar-sudipta-sap-z64aw\",\"authors\":[{\"name\":\"Malakar
+        Sudipta\"}]},{\"id\":\"cml3doxae1875000dqn2b45cjtg\",\"title\":\"SAP\",\"slug\":\"grant-norris-ian-wright-james-r-hurley-john-r-dunleavy-alison-gibson-sap-0cleb\",\"authors\":[{\"name\":\"Ian
+        Wright\"},{\"name\":\"Grant Norris\"},{\"name\":\"James R. Hurley\"},{\"name\":\"John
+        R. Dunleavy\"},{\"name\":\"Alison Gibson\"}]},{\"id\":\"cmlb3wy3u373600dlrmwue5y3t\",\"title\":\"SAP.\",\"slug\":\"gero-meissner-sap-il233\",\"authors\":[{\"name\":\"Gero
+        Meissner\"}]},{\"id\":\"clb1w937z9481110hurar7sqe79\",\"title\":\"SAP\u8CA1\u52D9\u7BA1\u63A7\uFF1A\u8CA1\u52D9\u7E3D\u76E3\u80CC\u5F8C\u7684\u300C\u7BA1\u7406\u5927\u5E2B\u300D\",\"slug\":\"sap-9d8k2\",\"authors\":[{\"name\":\"\u4EFB\u632F\u6E05\"}]},{\"id\":\"clb1w93819481160hurvxa6z2vw\",\"title\":\"SAP
+        __\u7BA1\u63A7\uFF1A____\u80CC\u540E\u7684\u201C\u7BA1\u7406\u5927_\u201D\",\"slug\":\"sap-k30dj\",\"authors\":[{\"name\":\"\u4EFB\u632F\u6E05\"}]},{\"id\":\"clcybqhby5293680iv6hjg7n5av\",\"title\":\"Sap
+        and Spile\",\"slug\":\"vera-valentine-sap-and-spile-egp9a\",\"authors\":[{\"name\":\"Vera
+        Valentine\"}]},{\"id\":\"cl48lvdcr8009430hd8fzlvaetn\",\"title\":\"Sap Rising\",\"slug\":\"a-a-gill-sap-rising-jehn6\",\"authors\":[{\"name\":\"A.
+        A. Gill\"}]},{\"id\":\"clnkt6kim15522780hgd6qiegofo\",\"title\":\"SAP HANA\",\"slug\":\"berg-dr-sap-hana-c4ag7\",\"authors\":[{\"name\":\"Berg
+        Dr\"}]},{\"id\":\"ckw827cga1077831etme2siu2o7\",\"title\":\"SAP on DB2 for
+        z/OS and OS/390: High Availability and Performance Monitoring with Data Sharing\",\"slug\":\"viviane-anavi-chaput-david-bellion-tim-bohlsen-humberto-carrasco-mike-gordon-flavio-lima-mary-siart-mike-zazulak-ibm-redbooks-sap-on-db2-for-zos-and-os390-high-availability-and-performance-monitoring-with-data-sharing-673e1\",\"authors\":[{\"name\":\"IBM
+        Redbooks\"},{\"name\":\"Mike Gordon\"},{\"name\":\"Viviane Anavi-Chaput\"},{\"name\":\"David
+        Bellion\"},{\"name\":\"Tim Bohlsen\"},{\"name\":\"Humberto Carrasco\"},{\"name\":\"Flavio
+        Lima\"},{\"name\":\"Mary Siart\"},{\"name\":\"Mike Zazulak\"}]},{\"id\":\"ckt0bgeaz19443815vmex8mpcyx\",\"title\":\"SAP
+        HANA\",\"slug\":\"bjarne-berg-penny-silvia-sap-hana-cob7q\",\"authors\":[{\"name\":\"Bjarne
+        Berg\"},{\"name\":\"Penny Silvia\"}]},{\"id\":\"cl1ntn64b943430i13w25tfvol\",\"title\":\"SAP
+        Mali Muhasebe (FI) Kullan\u0131c\u0131 \u0130\u015Flemleri\",\"slug\":\"baris-saka-sap-mali-muhasebe-fi-kullanici-islemleri-m7pih\",\"authors\":[{\"name\":\"Bar\u0131\u015F
+        SAKA\"}]},{\"id\":\"cl8orp8ht1612370isazcia6gge\",\"title\":\"SAP S/4HANA
+        Sales Certification Guide\",\"slug\":\"dario-franco-jon-simmonds-sap-s4hana-sales-certification-guide-7fx4a\",\"authors\":[{\"name\":\"Dar\xEDo
+        Franco\"},{\"name\":\"Jon Simmonds\"}]},{\"id\":\"ckt0bgebf19444415vmmkbzx3ls\",\"title\":\"SAP
+        HANA Platform Migration\",\"slug\":\"dino-quintero-damon-bull-vinicius-cosmo-cardoso-cleiton-freire-eric-kass-ibm-redbooks-sap-hana-platform-migration-ocyc6\",\"authors\":[{\"name\":\"IBM
+        Redbooks\"},{\"name\":\"Dino Quintero\"},{\"name\":\"Damon Bull\"},{\"name\":\"Vinicius
+        Cosmo Cardoso\"},{\"name\":\"Cleiton Freire\"},{\"name\":\"Eric Kass\"}]},{\"id\":\"ckt0bgebv19446415vm13j8hhqf\",\"title\":\"SAP
+        HANA - Implementation Guide\",\"slug\":\"bert-vanstechelman-sap-hana-implementation-guide-ov3e2\",\"authors\":[{\"name\":\"Bert
+        Vanstechelman\"}]},{\"id\":\"ckt0bgedd19451015vmrjgox41o\",\"title\":\"SAP
+        HANA on IBM Power Systems Backup and Recovery Solutions\",\"slug\":\"dino-quintero-rosane-goldstein-adriana-melges-quintanilha-weingart-pia-nymann-andrei-socoliuc-ibm-redbooks-sap-hana-on-ibm-power-systems-backup-and-recovery-solutions-13hjn\",\"authors\":[{\"name\":\"IBM
+        Redbooks\"},{\"name\":\"Pia Nymann\"},{\"name\":\"Dino Quintero\"},{\"name\":\"Rosane
+        Goldstein\"},{\"name\":\"Adriana Melges Quintanilha Weingart\"},{\"name\":\"Andrei
+        Socoliuc\"}]},{\"id\":\"ckt0bgedk19452315vmm12tzitk\",\"title\":\"SAP BW on
+        SAP HANA\",\"slug\":\"christian-savelli-sap-bw-on-sap-hana-2nl27\",\"authors\":[{\"name\":\"Christian
+        Savelli\"}]},{\"id\":\"ckt0bgedo19452915vmot8dpkfh\",\"title\":\"SAP HANA
+        Advanced Modeling\",\"slug\":\"dominique-alfermann-stefan-hartmann-benedikt-engel-sap-hana-advanced-modeling-3h6ip\",\"authors\":[{\"name\":\"Dominique
+        Alfermann, Stefan Hartmann, Benedikt Engel\"}]},{\"id\":\"ckt0bgeel19457015vmbo8s7nzi\",\"title\":\"SAP
+        HANA Cookbook\",\"slug\":\"chandrasekhar-mankala-ganesh-mahadevan-v-sap-hana-cookbook-u12ym\",\"authors\":[{\"name\":\"Chandrasekhar
+        Mankala\"},{\"name\":\"Ganesh Mahadevan V.\"}]},{\"id\":\"ckt0bgef819460915vmirrjvq5g\",\"title\":\"SAP
+        HANA on IBM Power Systems: High Availability and Disaster Recovery Implementation
+        Updates\",\"slug\":\"dino-quintero-luis-bolinches-rodrigo-ceron-mike-heino-john-wright-ibm-redbooks-sap-hana-on-ibm-power-systems-high-availability-and-disaster-recovery-implementation-updates-rybdr\",\"authors\":[{\"name\":\"IBM
+        Redbooks\"},{\"name\":\"John Wright\"},{\"name\":\"Dino Quintero\"},{\"name\":\"Luis
+        Bolinches\"},{\"name\":\"Rodrigo Ceron\"},{\"name\":\"Mike Heino\"}]}]}}\n"
+    headers:
+      CF-RAY:
+      - a63464aef91dc642-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:40 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=FONg23zldvUY3cc1hUTT4oaPgtE0Ro8zkVZnakYQp9EtZeN76vqkSf0ZlThH8O1ud01k6KvVdal3JdoK9p%2FDwQ08QI%2BkaW4%2BvGo%2F%2BhJU4gD%2FM5ikDrmse6cUEb5bD%2BNG3vqNbSv5%2B9xuN4o%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '4691'
+      etag:
+      - W/"1253-42dJLEdjy33uPraHL36K9SmtXbY"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1

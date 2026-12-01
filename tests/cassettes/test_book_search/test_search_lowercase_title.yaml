@@ -1,0 +1,81 @@
+interactions:
+- request:
+    body: '{"query": "\nquery SearchBooks($search: String!) {\n    searchBookV2(query:
+      $search) {\n        id\n        title\n        slug\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"search": "sapiens"}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '225'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: "{\"data\":{\"searchBookV2\":[{\"id\":\"ckgeaabxe279430zb8b71f60un\",\"title\":\"Sapiens\",\"slug\":\"sapiens-98ruh\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"clr4elb1y112530iw73wj83moc\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-derek-perkins-sapiens-cfyff\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"},{\"name\":\"Derek Perkins\"}]},{\"id\":\"ckvfg0ahm528897tp8bfajct8br\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-david-vanderneulen-sapiens-0039o\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"},{\"name\":\"David Vanderneulen\"}]},{\"id\":\"cl17w411o13402150iekatr3n9bk\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-f3a9g\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cl7g39wxz135970jg4smzake0x\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-rp39l\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cl6qtbhxm7991900ii2yt5b2wiw\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-93bf0\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cl7hqqvkl2169420if6zyvenelt\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-g0gin\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cl8p7uaow5877250ivjsddx6ehe\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-1rvqx\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"ckgickdvf145240y8y9j8n4lsi\",\"title\":\"Sapiens\",\"slug\":\"sapiens-calmq\",\"authors\":[{\"name\":\"Book
+        Summary\"}]},{\"id\":\"ckisxxf1110120zbq3zqz5rxb\",\"title\":\"Sapiens\",\"slug\":\"sapiens-z2arv\",\"authors\":[{\"name\":\"Philippe
+        Riche\"}]},{\"id\":\"ckrooqs6j615880178f6zb30usi\",\"title\":\"S\xE0piens\",\"slug\":\"sapiens-7326h\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cl1v2ftby2590040ix3acan2r3w\",\"title\":\"Sapiens\",\"slug\":\"eudald-carbonell-salvador-moya-robert-sala-josep-corbella-sapiens-r938z\",\"authors\":[{\"name\":\"Josep
+        Corbella\"},{\"name\":\"Eudald Carbonell\"},{\"name\":\"Salvador Moy\xE0\"},{\"name\":\"Robert
+        Sala\"}]},{\"id\":\"cl2g9bup16729380hqe220wbeqq\",\"title\":\"Sapiens\",\"slug\":\"university-press-sapiens-uf2yn\",\"authors\":[{\"name\":\"University
+        Press\"}]},{\"id\":\"ckuugkbpm121050313rd06vowwe9\",\"title\":\"Sapiens\",\"slug\":\"francois-savatier-silvana-condemi-sapiens-z51zz\",\"authors\":[{\"name\":\"Francois
+        Savatier, Silvana Condemi\"}]},{\"id\":\"cleo5p1se2982690gu5s8bco2bw\",\"title\":\"Sapiens\",\"slug\":\"summary-station-sapiens-b0wza\",\"authors\":[{\"name\":\"Summary
+        Station\"}]},{\"id\":\"cl9m8aed85551770hg6osn0bzl3\",\"title\":\"Sapiens\",\"slug\":\"eureka-books-sapiens-nlzz8\",\"authors\":[{\"name\":\"Eureka
+        Books\"}]},{\"id\":\"clncx3dtu1997700hu477zv6j6b\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-z1ygu\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"clbeotizc1497320hs5vfjimyva\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-h2i95\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"clt1sermz523120habsfvedu1p\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-un6ov\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"ckqz1czsk30975514wv5t129tgd\",\"title\":\"Sapiens\",\"slug\":\"sapiens-8ih0v\",\"authors\":[{\"name\":\"Fr\xE9d\xE9ric
+        Pontarolo\"}]}]}}\n"
+    headers:
+      CF-RAY:
+      - a63464b3487aac2d-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:41 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=hdPQKaLgLTEMrHeX9netoqYya7KXV36zZ8vd6iYJ9jkmKX2gvbOq9gy7BTlb%2B5zsnWfiOJbCul91zBFoL3W6pyzxrYAHriELqARmX2MPFVP3WaPCDCZZtWxIPlqCrYHZHiIEo6Y5zYJXOfM%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '2888'
+      etag:
+      - W/"b48-nYmU/5AAyKF9XR/UHhjMR0EB70Q"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1

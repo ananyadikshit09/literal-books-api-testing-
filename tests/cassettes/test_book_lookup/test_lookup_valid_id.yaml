@@ -1,0 +1,63 @@
+interactions:
+- request:
+    body: '{"query": "\nquery LookupById($bookId: String!) {\n    bookById(id: $bookId)
+      {\n        id\n        title\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"bookId": "ckgeaabxe279430zb8b71f60un"}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '222'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: '{"data":{"bookById":{"id":"ckgeaabxe279430zb8b71f60un","title":"Sapiens","authors":[{"name":"Yuval
+        Noah Harari"}]}}}
+
+        '
+    headers:
+      CF-RAY:
+      - a63464864fdbab2e-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:34 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1Pd8zHg7kpt%2BbkW86L94DYnBdQ%2BFk95LeEUtD2Tbs0XhsW8iEiWSxlDjRtXoTSUoc1hO8Xa82cZI8PWK7d%2BtKQVBRCPeBGoi8Rl6vyzUxiAK3KgYwZidR%2B03uNbD7cRQAGizIuG8CJ94PhE%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '117'
+      etag:
+      - W/"75-OXT0+FaITihSKhAyVy+rPFeOKxs"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1

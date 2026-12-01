@@ -1,0 +1,64 @@
+interactions:
+- request:
+    body: '{"query": "\nquery SearchBooks($search: String!) {\n    searchBookV2(query:
+      $search) {\n        id\n        title\n        slug\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"search": "123456789"}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '227'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: '{"data":{"searchBookV2":[{"id":"cld7eo1fa1434150htw9q26k1fl","title":"Mr
+        Benn 123456789","slug":"david-mckee-mr-benn-123456789-kwimk","authors":[{"name":"David
+        McKee"}]}]}}
+
+        '
+    headers:
+      CF-RAY:
+      - a63464b6bc271ebe-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:41 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IUVE7M3jAJG5buRmHqvX1gNrsZfXZzDRviBFmoIaJBwCISqCniW%2FNW82D29JtgSXfpe3VtdrZXAY5o7KEXumxOWSO6UYs40j040La1BI4te7pRqkDf4Juba0fIxkAqCcSqd6%2FZHzk2DcbBo%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '173'
+      etag:
+      - W/"ad-LuCV31iScQ4NpdiMF03hcByPf+s"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1
