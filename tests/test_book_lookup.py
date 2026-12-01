@@ -1,5 +1,7 @@
 import requests
 import pytest
+
+pytestmark = pytest.mark.vcr
  
 API_URL = "https://literal.club/graphql/"
  

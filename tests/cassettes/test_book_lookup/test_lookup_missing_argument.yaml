@@ -1,0 +1,60 @@
+interactions:
+- request:
+    body: '{"query": "\n    query {\n        bookById {\n            id\n            title\n        }\n    }\n    ",
+      "variables": {}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '122'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: '{"errors":[{"message":"Field \"bookById\" argument \"id\" of type \"String!\"
+        is required, but it was not provided.","extensions":{"code":"GRAPHQL_VALIDATION_FAILED"}}]}
+
+        '
+    headers:
+      CF-RAY:
+      - a634649b7b056a95-YYZ
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '170'
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:37 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=UbGsiHSza62L7B9zdj8bdOYxh5lNboLHIEX%2FtWus2Y7WqPr3c%2F5H6Dhd0OpFd2Brxr2AI6z%2BX7x4Ixa%2Br7Q%2FSeJA49cfmVxHqu9XJeM%2BFTkghVVtIQI42XDmG187B%2BQuUJ6vx1zmn7OB74s%3D"}]}'
+      Server:
+      - cloudflare
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      etag:
+      - W/"aa-auF0j2qwsyi+lPQ7GDMvTw7+Fmw"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 400
+      message: Bad Request
+version: 1

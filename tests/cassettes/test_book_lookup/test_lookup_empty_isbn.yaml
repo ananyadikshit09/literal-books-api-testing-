@@ -1,0 +1,63 @@
+interactions:
+- request:
+    body: '{"query": "\nquery LookupByIsbn($isbn: String!) {\n    bookByIsbn(isbn:
+      $isbn) {\n        id\n        title\n        isbn13\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"isbn": ""}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '212'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: '{"data":{"bookByIsbn":{"id":"cl4tpi7wj5386440h03h4hrll6f","title":"Chasing
+        River ","isbn13":null,"authors":[{"name":"Lettherebescars (Scarlet)"}]}}}
+
+        '
+    headers:
+      CF-RAY:
+      - a63464984ee10a36-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:36 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=hxUSqQwMDMgeZ26dx%2F%2Bg%2B6pMrygu8hHpKoU%2FPRJkLaSlwXddbhKl5oLc%2BHVF6cPjlbDnnFfqKVFfKeDnu5Ifx6f86IA9LzhAmMNcyxuLiNkujlna9MR5%2BOGofSBFlzYw8aU0NpQxaNQL66I%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '149'
+      etag:
+      - W/"95-6O+euTS/F/9Z4wy5G2DI5tHxMD8"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1

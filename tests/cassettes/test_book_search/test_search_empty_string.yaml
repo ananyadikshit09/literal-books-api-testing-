@@ -1,0 +1,60 @@
+interactions:
+- request:
+    body: '{"query": "\nquery SearchBooks($search: String!) {\n    searchBookV2(query:
+      $search) {\n        id\n        title\n        slug\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"search": ""}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '218'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: '{"data":{"searchBookV2":[]}}
+
+        '
+    headers:
+      CF-RAY:
+      - a63464a73bb43a02-YYZ
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '29'
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:39 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7NRuLmCe8W0c9j4rob4ZxQZJJJMItfHKfMV2qeifYvDMqsDIqzCBjSGk%2FhKUYuHv2bdFzr0Z7F0OII2fYLordqTGftP0ixic%2FPDVmm5CEqt%2Fpwe8VKN4TTBcNpCTUaGuE4MZ0p6bJp%2BNLWc%3D"}]}'
+      Server:
+      - cloudflare
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      etag:
+      - W/"1d-3InqLE6P9XRw2NDuhWlRmSQJC7w"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,53 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.1, pytest-9.2.0, pluggy-1.7.0 -- /Users/ananya/Desktop/literal-books-api-testing-/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/ananya/Desktop/literal-books-api-testing-
+collecting ... collected 20 items
+
+tests/test_book_lookup.py::test_lookup_valid_id PASSED                   [  5%]
+tests/test_book_lookup.py::test_lookup_nonexistent_id PASSED             [ 10%]
+tests/test_book_lookup.py::test_lookup_empty_id PASSED                   [ 15%]
+tests/test_book_lookup.py::test_lookup_whitespace_id PASSED              [ 20%]
+tests/test_book_lookup.py::test_lookup_special_character_id PASSED       [ 25%]
+tests/test_book_lookup.py::test_lookup_valid_isbn PASSED                 [ 30%]
+tests/test_book_lookup.py::test_lookup_nonexistent_isbn PASSED           [ 35%]
+tests/test_book_lookup.py::test_lookup_empty_isbn FAILED                 [ 40%]
+tests/test_book_lookup.py::test_lookup_invalid_isbn PASSED               [ 45%]
+tests/test_book_lookup.py::test_lookup_missing_argument PASSED           [ 50%]
+tests/test_book_search.py::test_search_valid_title PASSED                [ 55%]
+tests/test_book_search.py::test_search_valid_author PASSED               [ 60%]
+tests/test_book_search.py::test_search_nonexistent_title PASSED          [ 65%]
+tests/test_book_search.py::test_search_empty_string PASSED               [ 70%]
+tests/test_book_search.py::test_search_whitespace PASSED                 [ 75%]
+tests/test_book_search.py::test_search_special_characters PASSED         [ 80%]
+tests/test_book_search.py::test_search_partial_title PASSED              [ 85%]
+tests/test_book_search.py::test_search_lowercase_title PASSED            [ 90%]
+tests/test_book_search.py::test_search_unicode_title PASSED              [ 95%]
+tests/test_book_search.py::test_search_numeric_string PASSED             [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_lookup_empty_isbn ____________________________
+
+    def test_lookup_empty_isbn():
+        response = lookup_book(
+            LOOKUP_ISBN_QUERY,
+            {"isbn": ""}
+        )
+
+        assert response.status_code == 200
+        data = response.json()
+
+>       assert (
+            data.get("data", {}).get("bookByIsbn") is None
+            or "errors" in data
+        )
+E       AssertionError: assert ({'id': 'cl4tpi7wj5386440h03h4hrll6f', 'title': 'Chasing River ', 'isbn13': None, 'authors': [{'name': 'Lettherebescars (Scarlet)'}]} is None or 'errors' in {'data': {'bookByIsbn': {'id': 'cl4tpi7wj5386440h03h4hrll6f', 'title': 'Chasing River ', 'isbn13': None, 'authors': [{'name': 'Lettherebescars (Scarlet)'}]}}})
+E        +  where {'id': 'cl4tpi7wj5386440h03h4hrll6f', 'title': 'Chasing River ', 'isbn13': None, 'authors': [{'name': 'Lettherebescars (Scarlet)'}]} = <built-in method get of dict object at 0x102a35bc0>('bookByIsbn')
+E        +    where <built-in method get of dict object at 0x102a35bc0> = {'bookByIsbn': {'id': 'cl4tpi7wj5386440h03h4hrll6f', 'title': 'Chasing River ', 'isbn13': None, 'authors': [{'name': 'Lettherebescars (Scarlet)'}]}}.get
+E        +      where {'bookByIsbn': {'id': 'cl4tpi7wj5386440h03h4hrll6f', 'title': 'Chasing River ', 'isbn13': None, 'authors': [{'name': 'Lettherebescars (Scarlet)'}]}} = <built-in method get of dict object at 0x102a2f080>('data', {})
+E        +        where <built-in method get of dict object at 0x102a2f080> = {'data': {'bookByIsbn': {'id': 'cl4tpi7wj5386440h03h4hrll6f', 'title': 'Chasing River ', 'isbn13': None, 'authors': [{'name': 'Lettherebescars (Scarlet)'}]}}}.get
+
+tests/test_book_lookup.py:184: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_book_lookup.py::test_lookup_empty_isbn - AssertionError: as...
+========================= 1 failed, 19 passed in 5.47s =========================

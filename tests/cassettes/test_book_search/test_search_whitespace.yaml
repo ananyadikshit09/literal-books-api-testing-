@@ -1,0 +1,91 @@
+interactions:
+- request:
+    body: '{"query": "\nquery SearchBooks($search: String!) {\n    searchBookV2(query:
+      $search) {\n        id\n        title\n        slug\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"search": "   "}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '221'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: "{\"data\":{\"searchBookV2\":[{\"id\":\"cl8f3eu6i6469510iyxyvpedqny\",\"title\":\"Harry
+        Potter and the Philosopher\u2019s Stone\",\"slug\":\"joanne-k-rowling-harry-potter-and-the-philosophers-stone-5wvff\",\"authors\":[{\"name\":\"J.
+        K. Rowling\"}]},{\"id\":\"ckr1v6hi71jfg01cr9mj9b6pq\",\"title\":\"The Seven
+        Husbands of Evelyn Hugo\",\"slug\":\"the-seven-husbands-of-evelyn-hugo-gxx91\",\"authors\":[]},{\"id\":\"clkfs63v613265700iukf6fz6m3u\",\"title\":\"It
+        ends with us\",\"slug\":\"colleen-hoover-it-ends-with-us-9bexw\",\"authors\":[{\"name\":\"Colleen
+        Hoover\"}]},{\"id\":\"ckrpanj0e215261euwqu8z5fjw\",\"title\":\"A Court of
+        Thorns and Roses\",\"slug\":\"a-court-of-thorns-and-roses-8zelq\",\"authors\":[{\"name\":\"Sarah
+        J. Maas\"}]},{\"id\":\"clg9ijmuu1195080iz6rgql2qmm\",\"title\":\"The Song
+        of Achilles\",\"slug\":\"madeline-miller-the-song-of-achilles-1avf3\",\"authors\":[{\"name\":\"Madeline
+        Miller\"}]},{\"id\":\"ckraivhib0obm01bjwiog69uh\",\"title\":\"Hunger Games\",\"slug\":\"hunger-games-007da\",\"authors\":[]},{\"id\":\"ckw0gsxuy4019801ezhsqpaivnv\",\"title\":\"The
+        Cruel Prince\",\"slug\":\"perfection-learning-corporation-the-cruel-prince-6v1rd\",\"authors\":[{\"name\":\"Perfection
+        Learning Corporation\"}]},{\"id\":\"ckr1tfmut10c901cr4foc2n9f\",\"title\":\"Seis
+        de cuervos\",\"slug\":\"seis-de-cuervos-cj25z\",\"authors\":[]},{\"id\":\"ckrweuavi11557231798hwbplacs\",\"title\":\"A
+        Court of Mist and Fury\",\"slug\":\"a-court-of-mist-and-fury-ejkc0\",\"authors\":[{\"name\":\"Sarah
+        J. Maas\"}]},{\"id\":\"ckrafcvdu090c01bjejd71w0j\",\"title\":\"Harry Potter
+        and A chamber of secrets\",\"slug\":\"harry-potter-and-a-chamber-of-secrets-yfdke\",\"authors\":[]},{\"id\":\"cl87ip1so10204330ihpmhs8utq0\",\"title\":\"The
+        Love Hypothesis\",\"slug\":\"the-love-hypothesis-9e02k\",\"authors\":[]},{\"id\":\"ckfcge6qu19063f0yxb19uafu\",\"title\":\"Harry
+        Potter und der Gefangene von Askaban\",\"slug\":\"joanne-k-rowling-harry-potter-und-der-gefangene-von-askaban-3hfxu\",\"authors\":[{\"name\":\"J.
+        K. Rowling\"}]},{\"id\":\"ckgr3lacz26360zadt39sq96j\",\"title\":\"The Invisible
+        Life of Addie LaRue\",\"slug\":\"the-invisible-life-of-addie-larue-p19zd\",\"authors\":[{\"name\":\"V.E.
+        Schwab\"}]},{\"id\":\"cms9j18j1145366257p4deuetwxy\",\"title\":\"1984\",\"slug\":\"george-orwell-1984-62m2q\",\"authors\":[{\"name\":\"George
+        Orwell\"}]},{\"id\":\"cl79lyi0q1874620ig3d2o26397\",\"title\":\"The Fault
+        In Our Stars\",\"slug\":\"john-green-the-fault-in-our-stars-khhvn\",\"authors\":[{\"name\":\"John
+        Green\"}]},{\"id\":\"cku0yd5m13418891fx98u81u5lf\",\"title\":\"Verity\",\"slug\":\"colleen-hoover-verity-2fhy1\",\"authors\":[{\"name\":\"Colleen
+        Hoover\"}]},{\"id\":\"ckg2ljcqq1066onx22eq122yf\",\"title\":\"Harry Potter
+        and the Goblet of Fire\",\"slug\":\"harry-potter-and-the-goblet-of-fire-n36xp\",\"authors\":[{\"name\":\"Mary
+        GrandPr\xE9\"},{\"name\":\"J. K. Rowling\"}]},{\"id\":\"cko1uofqv2977231i6q4al3hfoo\",\"title\":\"Shadow
+        and Bone\",\"slug\":\"shadow-and-bone-brw6u\",\"authors\":[{\"name\":\"Leigh
+        Bardugo\"}]},{\"id\":\"ckraiiy8h0n0v01bjwia6ofqc\",\"title\":\"The Fellowship
+        of the Ring\",\"slug\":\"the-fellowship-of-the-ring-51qja\",\"authors\":[]},{\"id\":\"ckrnjm1bh11953614qyvlo459ma\",\"title\":\"The
+        Midnight Library\",\"slug\":\"the-midnight-library-plpym\",\"authors\":[{\"name\":\"Matt
+        Haig\"}]}]}}\n"
+    headers:
+      CF-RAY:
+      - a63464ab8cafab54-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:40 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XK14%2Fi5cXcI1WtdiH%2BIw9CrOP2QHHOU6zzdkfzi4MFT7EA6rzGU7oqSf18Ht3zB7liUd8WUKzXljWH3napPrJkISEkoDTWgDptw%2Fn8aAofpNgg1k8UoQ7CjAwOVSTRDztdiOYWBo4%2B41qUo%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '2990'
+      etag:
+      - W/"bae-/3BX8q7oedejJs+fQI1igAYEX8E"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1

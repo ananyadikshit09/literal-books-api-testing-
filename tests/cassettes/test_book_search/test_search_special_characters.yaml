@@ -1,0 +1,101 @@
+interactions:
+- request:
+    body: '{"query": "\nquery SearchBooks($search: String!) {\n    searchBookV2(query:
+      $search) {\n        id\n        title\n        slug\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"search": "@#$%^&*"}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '225'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: "{\"data\":{\"searchBookV2\":[{\"id\":\"cmqzqv66t6790060dn1lxxlffci\",\"title\":\"$textrm
+        {C}^*$-Algebras and Finite-Dimensional Approximations\",\"slug\":\"nathanial-p-brown-narutaka-ozawa-dollartextrm-c-dollar-algebras-and-finite-dimensional-approximations-p3rzg\",\"authors\":[{\"name\":\"Narutaka
+        Ozawa\"},{\"name\":\"Nathanial P. Brown\"}]},{\"id\":\"clc0ptuev1824910jvge0xits6x\",\"title\":\"Annihilating
+        Fields of Standard Modules of $\\\\mathfrak {sl}(2, \\\\mathbb {C})^\\\\sim
+        $ and Combinatorial Identities\",\"slug\":\"arne-meurman-mirko-primc-annihilating-fields-of-standard-modules-of-dollarmathfrak-sl2-mathbb-csim-dollar-and-combinatorial-identities-ber5x\",\"authors\":[{\"name\":\"Arne
+        Meurman\"},{\"name\":\"Mirko Primc\"}]},{\"id\":\"ckyio7746412600iurqr5c1txv\",\"title\":\"$
+        300 Million. As for 3 months to become the owner of 300000000 $\",\"slug\":\"aleksandr-nevzorov-dollar-300-million-as-for-3-months-to-become-the-owner-of-300000000-dollar-8yj00\",\"authors\":[{\"name\":\"\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440
+        \u041D\u0435\u0432\u0437\u043E\u0440\u043E\u0432\"}]},{\"id\":\"ckrqy7rpg648501fuggh3gjtxs\",\"title\":\"$
+        300 milh\xF5es. Parte 2. Felicidade\",\"slug\":\"dollar-300-milhoes-parte-2-felicidade-y4gj3\",\"authors\":[{\"name\":\"Alexander
+        Nevzorov\"}]},{\"id\":\"ckvfe4mox9980841fwbfclwppc0\",\"title\":\"$#*! My
+        Dad Says\",\"slug\":\"justin-halpern-dollar-my-dad-says-ozmf2\",\"authors\":[{\"name\":\"Justin
+        Halpern\"}]},{\"id\":\"ckwlh49zl31671613wcyv0q9mj8\",\"title\":\"$ 300 millones.
+        4 libro\",\"slug\":\"alexander-nevzorov-dollar-300-millones-4-libro-ze8fc\",\"authors\":[{\"name\":\"Alexander
+        Nevzorov\"}]},{\"id\":\"ckyf5yfkj3337000hymhnbfrbsx\",\"title\":\"$ 300 milioni.
+        4 libro\",\"slug\":\"alexander-nevzorov-dollar-300-milioni-4-libro-nqzm7\",\"authors\":[{\"name\":\"Alexander
+        Nevzorov\"}]},{\"id\":\"ckzca4lhd5963410irws743239s\",\"title\":\"$ 300 millones.
+        Parte 2. Felicidad\",\"slug\":\"alexander-nevzorov-dollar-300-millones-parte-2-felicidad-grc94\",\"authors\":[{\"name\":\"Alexander
+        Nevzorov\"}]},{\"id\":\"cl9y1york665540httsghhpey8\",\"title\":\"#$@%ing Read
+        Me\",\"slug\":\"peter-dewolf-dollarpercenting-read-me-khkeh\",\"authors\":[{\"name\":\"Peter
+        DeWolf\"}]},{\"id\":\"clc4fmrjk5397490hvi33jehb3r\",\"title\":\"$ [dollar
+        Sign]4,223.00 Profit in One Year on a Town Lot\",\"slug\":\"h-cecil-1872-from-old-cata-sheppard-dollar-dollar-sign422300-profit-in-one-year-on-a-town-lot-0n6y0\",\"authors\":[{\"name\":\"H
+        Cecil 1872- [From Old Cata Sheppard\"}]},{\"id\":\"clc4fmrjm5397540hviqgywtu17\",\"title\":\"$
+        DOLLAR SIGN10000 FOR MSS REJ\",\"slug\":\"samuel-rud-cook-dollar-dollar-sign10000-for-mss-rej-ui3iq\",\"authors\":[{\"name\":\"Samuel
+        Rud Cook\"}]},{\"id\":\"clc4fmrjp5397610hvirgmwwduk\",\"title\":\"$ [Dollar
+        Sign] 100,000 Per Year From Poultry. The Curtiss Poultry Book, Being a Complete
+        and Accurate Account of the Great Plant and Present Successful Methods of
+        W. R. and W. J. Curtiss\",\"slug\":\"michael-k-boyer-dollar-dollar-sign-100000-per-year-from-poultry-the-curtiss-poultry-book-being-a-complete-and-accurate-account-of-the-great-plant-and-present-successful-methods-of-w-r-and-w-j-curtiss-pj4br\",\"authors\":[{\"name\":\"Michael
+        K Boyer\"}]},{\"id\":\"clc4fmrjs5397660hvitros6pip\",\"title\":\"$ [Dollar
+        Sign] 20,000,000 of Appropriation for Medical Care of Veterans\",\"slug\":\"united-states-congress-house-committee-on-veterans-affairs-dollar-dollar-sign-20000000-of-appropriation-for-medical-care-of-veterans-1ywqn\",\"authors\":[{\"name\":\"United
+        States. Congress. House. Committee on Veterans' Affairs\"}]},{\"id\":\"clppwztar4456930hu5wfsp0e58\",\"title\":\"$
+        & C/!\",\"slug\":\"thomas-calak-dollar-and-c-7laz5\",\"authors\":[{\"name\":\"Thomas
+        Calak\"}]},{\"id\":\"clfx8tf2g5544290ke3qb75yvxm\",\"title\":\"Bachelor'$
+        Marriage\",\"slug\":\"akshat-pradeep-solanki-bachelordollar-marriage-fiqb3\",\"authors\":[{\"name\":\"Akshat
+        Pradeep Solanki\"}]},{\"id\":\"clumienab4348960hx2a0180i82\",\"title\":\"$
+        (D\xF3lar)\",\"slug\":\"eduarda-targioni-dollar-dolar-vq4mo\",\"authors\":[{\"name\":\"Eduarda
+        Targioni\"}]},{\"id\":\"cksy37idl294401ewxwc76sgv3\",\"title\":\"The $\\\\mod
+        2$ Cohomology Structure of Certain Fibre Spaces\",\"slug\":\"the-dollarmod-2dollar-cohomology-structure-of-certain-fibre-spaces-4rz88\",\"authors\":[{\"name\":\"William
+        S. Massey\"},{\"name\":\"Franklin P. Peterson\"}]},{\"id\":\"cl6vdvxf314333990ii2itx3ud3n\",\"title\":\"I.R.$.\",\"slug\":\"stephen-desberg-irdollar-1zb0l\",\"authors\":[{\"name\":\"Stephen
+        Desberg\"}]},{\"id\":\"cl9lf5fse4602190hymg05ewzke\",\"title\":\"The $ 30,000
+        Bequest and Other Stories\",\"slug\":\"mark-twain-the-dollar-30000-bequest-and-other-stories-qolyz\",\"authors\":[{\"name\":\"Mark
+        Twain\"}]},{\"id\":\"cl6vdvz3514338290ii2hjy4vksq\",\"title\":\"I.R.$.\",\"slug\":\"stephen-desberg-irdollar-j1ekf\",\"authors\":[{\"name\":\"Stephen
+        Desberg\"}]}]}}\n"
+    headers:
+      CF-RAY:
+      - a63464ad1b88e3ce-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:40 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5dWuU5kg4s9tH9bLihp4Kj2TINkGQ2oO6HdjZVDCksdTj9LbeXqQNjPgSeFZcRS1xs8OwpnBGH0bVrsU6iyrCixWgPT50WqTiYWYN4sJEFus24FvGPv%2FINNvO21rKt1MXuf3mvj3IOhFYM8%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '4463'
+      etag:
+      - W/"116f-bpJ8FARrteS8FYJstWEkl/tFzZg"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1

@@ -1,0 +1,97 @@
+interactions:
+- request:
+    body: '{"query": "\nquery SearchBooks($search: String!) {\n    searchBookV2(query:
+      $search) {\n        id\n        title\n        slug\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"search": "Yuval Noah Harari"}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '235'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: "{\"data\":{\"searchBookV2\":[{\"id\":\"cketqjuos21349jm0y9d53yazm\",\"title\":\"Eine
+        kurze Geschichte der Menschheit\",\"slug\":\"yuval-noah-harari-eine-kurze-geschichte-der-menschheit-0df9y\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cknedkn2l1354481id7js7ski15\",\"title\":\"21 Lessons
+        for the 21st Century\",\"slug\":\"21-lessons-for-the-21st-century-ryddo\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"ckp2b1acv7936271i8w019vvg7a\",\"title\":\"Sapiens:
+        A Graphic History\",\"slug\":\"sapiens-a-graphic-history-ijjpv\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"ckp2b1alt7936981i8wz1mlfppj\",\"title\":\"21 Lektionen
+        f\xFCr das 21. Jahrhundert\",\"slug\":\"21-lektionen-fur-das-21-jahrhundert-clyn4\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"ckq0rfun221781rilxq4674zg\",\"title\":\"Money\",\"slug\":\"money-irx8o\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cksyml6ne1623561j8gdch80fj8\",\"title\":\"Homo
+        deus\",\"slug\":\"homo-deus-ugiz8\",\"authors\":[{\"name\":\"Yuval Noah Harari\"}]},{\"id\":\"ckubx2hl41957791fy78irmmyle\",\"title\":\"Sapiens\",\"slug\":\"yuval-noah-harari-sapiens-njhyn\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cky0dvpae7368580igai7viv5b8\",\"title\":\"Sapiens.
+        Od zwierz\u0105t do bog\xF3w\",\"slug\":\"yuval-noah-harari-sapiens-od-zwierzat-do-bogow-mvhqm\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"ckzv49lhc6109880hi94gv9tyoo\",\"title\":\"Homo
+        Deus: Yarinin Kisa Bir Tarihi\",\"slug\":\"yuval-noah-harari-homo-deus-yarinin-kisa-bir-tarihi-ek3zx\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cmndlavce14223980do8vei2rmbx\",\"title\":\"Nexus\",\"slug\":\"yuval-noah-harari-nexus-lzkqh\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cl9pgh41e4328410hf57g4655cd\",\"title\":\"Yuval
+        Noah Harari\",\"slug\":\"murat-nedim-yuval-noah-harari-60bxn\",\"authors\":[{\"name\":\"Murat
+        Nedim\"}]},{\"id\":\"cl2g9bup26729400hqejej0idxs\",\"title\":\"Sapiens By
+        Yuval Noah Harari\",\"slug\":\"yuval-noah-harari-sapiens-by-yuval-noah-harari-rpw4h\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cmlat6o7c15869870dlr5xq8bz7e\",\"title\":\"Yuval
+        Noah Harari a Brief History of Humankind Sapiens & Homo Deus Books Set\",\"slug\":\"yuval-noah-harari-yuval-noah-harari-a-brief-history-of-humankind-sapiens-and-homo-deus-books-set-9igii\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"ckyucncjd1609700hf9pq6dj227\",\"title\":\"Yuval
+        Noah Harari Collection 3 Books Set\",\"slug\":\"yuval-noah-harari-yuval-noah-harari-collection-3-books-set-0ru8x\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"ckv5tbp0d14450916wv8swq28h0\",\"title\":\"Entrevista
+        a Yuval Noah Harari\",\"slug\":\"yuval-noah-harari-entrevista-a-yuval-noah-harari-ko8nw\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cl05s2ha32456980hx40cnz5e5h\",\"title\":\"Yuval
+        Noah Harari Seti Ciltsiz\",\"slug\":\"yuval-noah-harari-yuval-noah-harari-seti-ciltsiz-w2qpe\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cmlat7ocl15975970dlre9om92tk\",\"title\":\"Yuval
+        Noah Harari Collection Set (Sapiens, Homo Deus, 21 Lessons for 21st Century
+        and Nexus a Brief History of Information Networks from the Stone Age to AI)\",\"slug\":\"yuval-noah-harari-yuval-noah-harari-collection-set-sapiens-homo-deus-21-lessons-for-21st-century-and-nexus-a-brief-history-of-information-networks-from-the-stone-age-to-ai-ky82u\",\"authors\":[{\"name\":\"Yuval
+        Noah Harari\"}]},{\"id\":\"cmw13ah7a14209857q6tg0gkf1k\",\"title\":\"Yuval
+        Noah Harari and Nexus\",\"slug\":\"mira-everly-yuval-noah-harari-and-nexus-ok4nx\",\"authors\":[{\"name\":\"Mira
+        Everly\"}]},{\"id\":\"cmw13ah7a14207857q6tdxxjg0f\",\"title\":\"Yuval Noah
+        Harari y Nexus\",\"slug\":\"adrian-m-mercer-yuval-noah-harari-y-nexus-7a29x\",\"authors\":[{\"name\":\"Adrian
+        M. Mercer\"}]},{\"id\":\"cmw13ah7a14205357q6cwf363gm\",\"title\":\"Yuval Noah
+        Harari and Nexus\",\"slug\":\"camila-serrano-yuval-noah-harari-and-nexus-gu4g1\",\"authors\":[{\"name\":\"Camila
+        Serrano\"}]}]}}\n"
+    headers:
+      CF-RAY:
+      - a634649ecb6dfcd9-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:38 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pLxE9TAk1ntdUxACM50xodSiKaONkRzj8Pq56SSlJiH%2Fbkeom32pCqSS5uMgb9sgfWD4oijXpGrH%2FGICbC25wwxwzHFVk6Kplo0ix%2BD3lxV3BaEn7yA5XbtV%2B%2FY8MffI5CeU6JkBCv82zXM%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '3712'
+      etag:
+      - W/"e80-OA0d/UihS98OnA5aEfzX5sa3Tvg"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1

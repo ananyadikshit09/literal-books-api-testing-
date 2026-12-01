@@ -1,0 +1,63 @@
+interactions:
+- request:
+    body: '{"query": "\nquery LookupByIsbn($isbn: String!) {\n    bookByIsbn(isbn:
+      $isbn) {\n        id\n        title\n        isbn13\n        authors {\n            name\n        }\n    }\n}\n",
+      "variables": {"isbn": "9780062316110"}}'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '225'
+      Content-Type:
+      - application/json
+      User-Agent:
+      - python-requests/2.34.2
+    method: POST
+    uri: https://literal.club/graphql/
+  response:
+    body:
+      string: '{"data":{"bookByIsbn":{"id":"ckpptxpp01226151givfzdstoh7","title":"Sapiens","isbn13":"9780062316110","authors":[{"name":"Yuval
+        Noah Harari"}]}}}
+
+        '
+    headers:
+      CF-RAY:
+      - a63464952d38ac21-YYZ
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Tue, 01 Dec 2026 19:10:36 GMT
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=CxWCph07%2F%2Fr0HUpFHuMIs2T5nkfErMIZU3npM5OTUl3%2FQ0UCkN7yNGAymHKjI32Z2Y3rnhvrUabhCqLGi3X3ulnSoFkaMnQQD5QbSkma5I9qfH2Nf56PO%2BAtbyLWmiT0ZOsyir1cEFOXh34%3D"}]}'
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      content-length:
+      - '145'
+      etag:
+      - W/"91-QueSK4+KtyCvJHfN1YTFVUZoJzU"
+      vary:
+      - Origin
+      via:
+      - 1.1 Caddy
+      x-powered-by:
+      - Express
+    status:
+      code: 200
+      message: OK
+version: 1
